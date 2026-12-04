@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yume — японская кухня в эстетике минимализма.">
+  <title>Yume — японская кухня</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="logo" href="#top" aria-label="Yume — главная">YUME <span>夢</span></a>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav class="navigation">
+        <a href="#top">Главная</a><a href="#menu">Меню</a><a href="#about">О ресторане</a>
+        <a href="#offers">Сеты</a><a href="#contacts">Контакты</a>
+      </nav>
+      <button class="account-button" id="open-account">Личный кабинет</button>
+      <button class="cart-button" id="open-cart">Корзина <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Японская кухня · Санкт-Петербург</p>
+          <h1>Вкус, в котором<br><em>есть тишина.</em></h1>
+          <p class="lead">В Yume мы соединяем японские традиции, свежие ингредиенты и внимание к каждой детали.</p>
+          <a class="button button-dark" href="#menu">Открыть меню</a>
+        </div>
+        <div class="hero-image" role="img" aria-label="Премиальная подача суши в ресторане Yume">
+          <img src="assets/sushi.jpg" alt="Суши с лососем на тёмной керамической тарелке">
+          <div class="image-label">SUSHI · RAMEN · JAPAN</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <article><span class="feature-number">01</span><h3>Свежие ингредиенты</h3><p>Внимательно выбираем продукты и бережно раскрываем вкус.</p></article>
+      <article><span class="feature-number">02</span><h3>Японская эстетика</h3><p>Минимализм, гармония и уважение к традициям.</p></article>
+      <article><span class="feature-number">03</span><h3>Просто заказать</h3><p>Выберите любимые блюда и соберите заказ в несколько шагов.</p></article>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+        
+        <div class="menu-tools"><label class="search-wrap"><span class="search-label">Поиск по меню</span><input id="menu-search" type="search" placeholder="Например, лосось или удон" autocomplete="off"></label></div>
+        <div class="categories" id="categories">
+          <button class="category active" data-category="all">Все</button>
+          <button class="category" data-category="rolls">Роллы</button>
+          <button class="category" data-category="sets">Сеты</button>
+          <button class="category" data-category="hot">Горячее</button>
+          <button class="category" data-category="drinks">Напитки</button>
+        </div>
+        <div class="product-grid" id="products"></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-art" aria-label="Интерьер премиального японского ресторана Yume"><img src="assets/restaurant_interior_premium.jpg" alt="Премиальный интерьер японского ресторана Yume"><div class="about-kanji">夢</div></div>
+        <div class="about-copy"><p class="eyebrow">Наша философия</p><h2>Маленькие детали.<br>Большое впечатление.</h2>
+          <p>Yume — это мечта о месте, где можно замедлиться, почувствовать вкус момента и открыть для себя японскую кухню в современном прочтении.</p>
+          <p>Мы верим в простоту, качество и гармонию — от первого ингредиента до последнего штриха сервировки.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="offers-section" id="offers">
+      <div class="container offer-card">
+        <div><p class="eyebrow">Для хорошего вечера</p><h2>Сеты для компании</h2><p>Соберите настроение для встречи, ужина или уютного вечера дома.</p><a class="button button-light" href="#menu" data-set-filter="sets">Выбрать сет</a></div>
+        <div class="offer-decoration">Y<br><span>U</span><br>M<br><span>E</span></div>
+      </div>
+    </section>
+
+    <section class="contacts-section" id="contacts">
+      <div class="container contacts-grid">
+        <div><p class="eyebrow">Будем рады видеть вас</p><h2>Контакты</h2><p class="contact-line">Санкт-Петербург, ул. Сакуры, 12</p><p class="contact-line">Ежедневно · 11:00–23:00</p><p class="contact-line">+7 (812) 123-45-67</p><p class="contact-line">hello@yume.example</p></div>
+        <form id="contact-form" class="contact-form"><h3>Напишите нам</h3><label>Имя<input name="name" required placeholder="Ваше имя"></label><label>Телефон<input name="phone" type="tel" required pattern="[+0-9()\s-]{7,20}" placeholder="+7 (___) ___-__-__"></label><label>Сообщение<textarea name="message" rows="3" placeholder="Ваш вопрос"></textarea></label><button class="button button-dark" type="submit">Отправить</button><p class="form-message" aria-live="polite"></p></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="logo" href="#top">YUME <span>夢</span></a><p>Место, где вкус встречается с тишиной.</p><small>© Yume, 2026</small></div></footer>
+
+  <dialog id="account-dialog" class="account-dialog"><div class="cart-header"><h2>Личный кабинет</h2><button class="close-account" aria-label="Закрыть">×</button></div><div id="account-content"></div></dialog>
+  <dialog id="auth-dialog" class="auth-dialog"><div class="cart-header"><h2 id="auth-title">Вход</h2><button class="close-auth" aria-label="Закрыть">×</button></div><div class="auth-tabs"><button id="login-tab" class="active">Войти</button><button id="register-tab">Регистрация</button></div><form id="auth-form"><label>Имя<input name="name" id="auth-name" placeholder="Имя" hidden></label><label>Email<input name="email" type="email" required placeholder="email@example.com"></label><label>Пароль<input name="password" type="password" required minlength="4" placeholder="Пароль"></label><button class="button button-dark" id="auth-submit" type="submit">Войти</button></form><p id="auth-message" class="form-message"></p></dialog>
+  <dialog id="cart-dialog" class="cart-dialog"><div class="cart-header"><h2>Ваш заказ</h2><button class="close-cart" aria-label="Закрыть">×</button></div><div id="cart-items"></div><div class="cart-total"><strong>Итого:</strong><strong id="cart-total">0 ₽</strong></div><button class="button button-dark checkout" id="checkout">Оформить заказ</button><p id="cart-message" class="form-message"></p></dialog>
+  <dialog id="checkout-dialog" class="checkout-dialog"><div class="cart-header"><h2>Оформление заказа</h2><button class="close-checkout" aria-label="Закрыть">×</button></div><form id="checkout-form"><label>Имя<input name="name" required></label><label>Телефон<input name="phone" type="tel" required pattern="[+0-9()\s-]{7,20}" placeholder="+7 (___) ___-__-__"></label><label>Адрес доставки<input name="address" required minlength="5"></label><label>Комментарий<textarea name="comment" rows="2"></textarea></label><button class="button button-dark" type="submit">Подтвердить заказ</button></form><p id="checkout-message" class="form-message"></p></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
